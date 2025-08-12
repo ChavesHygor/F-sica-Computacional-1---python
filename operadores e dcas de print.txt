@@ -1,0 +1,35 @@
+int = numero inteiros
+float = numeros reias ou ponto flutuantes
+bool = verdadeiro (True) ou falso (False)
+str = mensagens ("aksndjhasbhjdskjk23453430ow/!")
+
+
+a= input("Digie algo:")
+print('o tipo primitivo deste valor é {}'.format(type(a)))
+print('Só tem espaços?' , a.isspace())
+print('Só tem letra? {}' .format(a.isalpha()))
+print('Só tem números? {}' . format(a.isnumeric()))
+print('Tem números e letras? {}' .format(a.isalnum()))
+print('Esta em maiusculas? {}' .format(a.isupper()))
+print('Esta em minusculas? {}' .format(a.islower()))
+print('Esta capitalizada? {}' .format(a.istitle()))
+
+
++  soma
+-  subtração
+** exponecial
+// divisão inteira
+%  resto
+== igual
+= recebe
+pow() potencia
+Ordem de Precedência
+()
+:.Uf Ucasas apos a virgula
+end='' continua a linha de baixo
+\n quebra de linha 
+
+**
+* / // %
+
+usar {;<>*n^P}, faz str vir alinhada à direita, esquerda ou centralizado com P caracteres de n ou em espaços caso n=fazio
